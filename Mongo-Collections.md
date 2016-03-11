@@ -35,7 +35,7 @@
 {
 	ownerId: Meteor.UserId(),
 	description: "I have played many gigs before. Please pick me.",
-        dateApplied: 3/11/2016
+    dateApplied: 3/11/2016,
 	url: "/gig/1239124"
 }
 ```
