@@ -28,15 +28,6 @@
 }
 ```
 
-# Contracts
-```
-{
-	employerOwnerId: <ObjectId>
-	employeeOwnerId: <ObjectId>,
-	title: "This is a title",
-	paymentSun: 20000
-}
-```
 # Applications
 ```
 {
@@ -44,5 +35,16 @@
 	description: "I have played many gigs before. Please pick me.",
     dateApplied: 3/11/2016,
 	url: "/gig/1239124"
+}
+```
+
+# Contracts
+Contracts are created after applications are agreed upon and completed.
+```
+{
+	employerOwnerId: <ObjectId>
+	employeeOwnerId: <ObjectId>,
+	title: "This is a title",
+	paymentSun: 20000
 }
 ```
