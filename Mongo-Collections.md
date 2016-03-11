@@ -40,9 +40,11 @@ Services are created by employers when they are looking to hire a musician. We r
 ```
 
 # Applications
+Applications are created by musicians who apply to services. Applications will be sent to the user.
 ```
 {
 	ownerId: Meteor.UserId(),
+	employerId: Meteor.UserId(), // user id of employer
 	description: "I have played many gigs before. Please pick me.",
         dateApplied: 3/11/2016,
 	url: "/gig/1239124"
