@@ -29,7 +29,14 @@
 ```
 
 # Contracts
-
+```
+{
+	employerOwnerId: <ObjectId>
+	employeeOwnerId: <ObjectId>,
+	title: "This is a title",
+	paymentSun: 20000
+}
+```
 # Applications
 ```
 {
