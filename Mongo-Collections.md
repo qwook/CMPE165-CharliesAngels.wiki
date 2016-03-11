@@ -28,12 +28,23 @@
 }
 ```
 
+# Services
+Services are created by employers when they are looking to hire a musician. We refer to this collection when we search for job listens
+```
+{
+	title: "Guitarist wanted for private party",
+	description: "Having get-together with friends, need musician for entertainment",
+	pay: 10000,
+	keywords: "guitarist party awesome talent wanted"
+}
+```
+
 # Applications
 ```
 {
 	ownerId: Meteor.UserId(),
 	description: "I have played many gigs before. Please pick me.",
-    dateApplied: 3/11/2016,
+        dateApplied: 3/11/2016,
 	url: "/gig/1239124"
 }
 ```
