@@ -1,3 +1,3 @@
 Welcome to the CMPE165-CharliesAngels wiki!
 
-[Mongo Collections](/mongocollectinos)
+[Mongo Collections](https://github.com/qwook/CMPE165-CharliesAngels/wiki/Mongo-Collections)
