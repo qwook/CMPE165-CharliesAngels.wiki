@@ -58,6 +58,8 @@ Contracts are created after applications are agreed upon and completed.
 	employerOwnerId: <ObjectId>
 	musicianOwnerId: <ObjectId>,
 	title: "This is a title",
-	paymentSun: 20000
+	paymentSun: 20000,
+	signedByEmployer: true/false,
+	signedByMusician: true/false
 }
 ```
