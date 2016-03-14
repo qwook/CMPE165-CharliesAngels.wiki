@@ -56,7 +56,7 @@ Contracts are created after applications are agreed upon and completed.
 ```
 {
 	employerOwnerId: <ObjectId>
-	employeeOwnerId: <ObjectId>,
+	musicianOwnerId: <ObjectId>,
 	title: "This is a title",
 	paymentSun: 20000
 }
