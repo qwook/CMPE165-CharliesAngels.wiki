@@ -52,8 +52,6 @@ To translate, it means: `Cats.find( age < 10 )`
   
 Most operators in MongoDB start with a dollar sign ($), for ex: $not, $gt, $lt, $gte, $lte. Can you guess what these means?
 
-I'll give you a hint:
-
 | Operator      | Meaning       |
 | ------------- |---------------|
 | $gt           | >             |
