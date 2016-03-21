@@ -37,7 +37,11 @@
 	description: "Having get-together with friends, need musician for entertainment",
 	pay: 10000,
 	keywords: "guitarist party awesome talent wanted",
-	live: true/false
+	live: true/false,
+	signedByEmployer: true/false,
+	signedByMusician: true/false,
+	employerSignedDate: new Date(), // specifies when employer signed
+	musicianSignedDate: new Date()  // specifies when musician signed
 }
 ```
 
