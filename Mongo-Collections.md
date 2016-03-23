@@ -19,12 +19,23 @@
 ```
 
 # Notifications
+Notifications let the user know that something has happened that may need their attention. 
+Example notifications are: Employers being notified of applicants to their listing, musicians being notified
+about their application being accepted, etc.
 ```
 {
-	ownerId: <ObjectId>
-	title: "This is a title",
-	description: "This is a notification description",
-	url: "/gig/1239124"
+            //user that the notification is going to
+            userId: notificationObj.userId,
+            // what kind of notification is going, aka gig, application, friend request, etc
+            objectType: notificationObj.objectType,
+            //what specific thing you are referencing. aka gig id, user id, etc
+            objectTypeId: notificationObj.objectTypeId,
+            //notification title
+            title: notificationObj.title,
+            //description of notification
+            description: notificationObj.description,
+            //lets you know if the notification was read
+            read: false
 }
 ```
 
