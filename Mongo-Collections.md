@@ -1,5 +1,5 @@
 # Meteor.Users
-
+Users encompass both employers and musicians (employee). All users have a unique _id that helps distinguish them from different users.
 ```
 {
 	username: "",
