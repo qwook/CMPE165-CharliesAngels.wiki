@@ -57,13 +57,17 @@ about their application being accepted, etc.
 ```
 
 # Applications
-Applications are created by musicians who apply to services. Applications will be sent to the user.
+Applications are created by musicians who apply to services. Applications will be sent to the employer.
 ```
 {
-	ownerId: Meteor.UserId(),
-	employerId: Meteor.UserId(), // user id of employer
-	description: "I have played many gigs before. Please pick me.",
-        dateApplied: 3/11/2016,
-	url: "/gig/1239124"
+	//user that is applying for position
+            userId: applicationObj.userId,
+            //gig id that the application is for
+            gigId: applicationObj.gigId,
+            //employer id --NOT IN USE YET--
+            //file upload --NOT IN USE YET--
+            
+            //new, accepted, or declined --MAYBE CHANGE LATER--
+            status: "new"
 }
 ```
