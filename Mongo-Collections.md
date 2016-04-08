@@ -45,6 +45,7 @@ about their application being accepted, etc.
 ```
 {
 	title: "Guitarist wanted for private party",
+	employer: <Meteor.User objectId>
 	description: "Having get-together with friends, need musician for entertainment",
 	pay: 10000,
 	keywords: "guitarist party awesome talent wanted",
