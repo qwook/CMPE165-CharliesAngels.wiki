@@ -72,3 +72,11 @@ Applications are created by musicians who apply to services. Applications will b
             status: "new"
 }
 ```
+
+# SoundCloud
+```
+{
+	owner: <Meteor.Users id>
+	html: "<iframe>...</iframe>"
+}
+```
