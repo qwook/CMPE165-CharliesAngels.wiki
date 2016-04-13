@@ -68,7 +68,7 @@ Applications are created by musicians who apply to services. Applications will b
             //employer id --NOT IN USE YET--
             //file upload --NOT IN USE YET--
             
-            //new, accepted, or declined --MAYBE CHANGE LATER--
+            //new, processing, accepted, or declined
             status: "new"
 }
 ```
