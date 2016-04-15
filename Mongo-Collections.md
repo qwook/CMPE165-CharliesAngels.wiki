@@ -88,6 +88,6 @@ Applications are created by musicians who apply to services. Applications will b
 	to: <Meteor.Users id>,
 	rating: 1-5,
 	description: <String>,
-	for: <Service id>
+	service: <Service id>
 }
 ```
