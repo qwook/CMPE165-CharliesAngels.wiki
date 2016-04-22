@@ -6,4 +6,4 @@ Welcome to the CMPE165-CharliesAngels wiki!
 
 ## User Timeline
 
-![User Timeline](https://docs.google.com/drawings/d/1eYvRfjw0Qn0drR5V3KZomnF-uljU5N7aFxlcXHFw-7g/edit?usp=sharing)
+![User Timeline](http://i.imgur.com/TMwfo9d.png)
