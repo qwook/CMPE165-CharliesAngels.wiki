@@ -48,7 +48,7 @@ about their application being accepted, etc.
 	employer: <Meteor.User objectId>
 	description: "Having get-together with friends, need musician for entertainment",
 	wage: 10000,
-        dateCreated: date.now //takes the current date stamp and uses a package to decode into user-friendly dates later
+    dateCreated: date.now //takes the current date stamp and uses a package to decode into user-friendly dates later
 	keywords: "guitarist party awesome talent wanted",
 	live: true/false,
 	signedByEmployer: true/false,
