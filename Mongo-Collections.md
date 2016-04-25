@@ -48,12 +48,14 @@ about their application being accepted, etc.
 	employer: <Meteor.User objectId>
 	description: "Having get-together with friends, need musician for entertainment",
 	wage: 10000,
+        dateCreated: date.now //takes the current date stamp and uses a package to decode into user-friendly dates later
 	keywords: "guitarist party awesome talent wanted",
 	live: true/false,
 	signedByEmployer: true/false,
 	signedByMusician: true/false,
 	employerSignedDate: new Date(), // specifies when employer signed
 	musicianSignedDate: new Date()  // specifies when musician signed
+
 }
 ```
 
@@ -67,7 +69,7 @@ Applications are created by musicians who apply to services. Applications will b
             gigId: applicationObj.gigId,
             //employer id --NOT IN USE YET--
             //file upload --NOT IN USE YET--
-            
+            dateCreated: date.now //takes the current date stamp and uses a package to decode into user-friendly dates later
             //new, processing, accepted, or declined
             status: "new"
 }
