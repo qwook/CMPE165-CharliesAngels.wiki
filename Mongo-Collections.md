@@ -75,6 +75,22 @@ Applications are created by musicians who apply to services. Applications will b
 }
 ```
 
+# Contract
+Contracts are created after a musician signs a contract
+```
+{
+            // Service that the contract is being signed for
+            serviceId: contractObj.serviceId
+            // Application that the user applied with
+            applicationId: contractObj.applicationId
+	    // Employer that accepted the applicant
+            employerId: contractObj.employerId
+            // Applicant that was accepted
+            musicianId: contractObj.musicianId
+            // Date that the contract was signe
+            dateSigned: new Date()
+}
+```
 # SoundCloud
 ```
 {
