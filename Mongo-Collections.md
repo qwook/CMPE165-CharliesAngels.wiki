@@ -63,7 +63,7 @@ about their application being accepted, etc.
 Applications are created by musicians who apply to services. Applications will be sent to the employer.
 ```
 {
-	//user that is applying for position
+	    //user that is applying for position
             userId: applicationObj.userId,
             //gig id that the application is for
             gigId: applicationObj.gigId,
@@ -83,11 +83,11 @@ Contracts are created after a musician signs a contract
             serviceId: contractObj.serviceId
             // Application that the user applied with
             applicationId: contractObj.applicationId
-	    // Employer that accepted the applicant
+            // Employer that accepted the applicant
             employerId: contractObj.employerId
             // Applicant that was accepted
             musicianId: contractObj.musicianId
-            // Date that the contract was signe
+            // Date that the contract was signed
             dateSigned: new Date()
 }
 ```
