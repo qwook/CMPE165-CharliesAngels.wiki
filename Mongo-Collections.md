@@ -26,16 +26,12 @@ about their application being accepted, etc.
 {
             //user that the notification is going to
             userId: notificationObj.userId,
-            // what kind of notification is going, aka gig, application, friend request, etc
-            objectType: notificationObj.objectType,
-            //what specific thing you are referencing. aka gig id, user id, etc
-            objectTypeId: notificationObj.objectTypeId,
-            //notification title
-            title: notificationObj.title,
-            //description of notification
-            description: notificationObj.description,
-            //lets you know if the notification was read
-            read: false
+            type: "notificationNewApplication", // template name for notification (go to notification.html)
+            templateData: { // really depends on the template. go to the template in notification.html
+                from: Meteor.userId(),
+                gigId: service._id
+            },
+            read: false // will be marked read if link is clicked
 }
 ```
 
